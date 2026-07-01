@@ -28,6 +28,9 @@
 > デザイナーがSP用画像を作成する際は、**横幅549px前後**を基準にすると採寸ズレが起きません。
 > モックHTMLの画像プレースホルダーにもこの幅を記載します（詳細は `04_sections.md`）。
 
+> ★実LP本番コード由来：実際の商品ページは **`width:100%; max-width:880px; margin:0 auto`** のレスポンシブで、画像は `width:100%`（PC/SP兼用の画像スタック）。
+> つまり本番は「800px固定」ではなく**880px上限の可変**。**構成モック（採寸用）はPC800px/SP628pxの原寸を維持**しつつ、本番コードの画像基準幅は**800〜880px**（`width="640"`等の指定は`07`準拠でR-Cabinet画像側に合わせる）。
+
 ### コンテナの基本HTML
 
 ```html
@@ -59,8 +62,12 @@ HARUTASのトーン（百貨店の接客＝丁寧で上品）に合うよう、�
 
 | 用途 | font-family |
 |------|-------------|
-| 基本（本文・見出し共通） | `"Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif` |
+| 基本（本文・見出し共通） | `'Noto Sans JP', "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif` |
 | 数字・価格の強調（任意） | 上記と同じ。価格は級数と色で目立たせ、欧文フォントには置き換えない |
+
+> ★実LP本番コード由来の確定：フォントは **`'Noto Sans JP', sans-serif`**（旧「ヒラギノ」から更新。ヒラギノ/Yu Gothicはフォールバックに残す）。
+> 実LP本番のHTML部の級数・行間：ボタン=26px(白) ／ 見出し(.fz18)=18px・weight500・中央 ／ ラベル(.orangeLabel)=17px bold(白/オレンジ地) ／ 本文=18px ／ 表=13px ／ SEO注記=11px・weight300 ／ **line-height:1.5**。
+> ※本番の装飾・見出し・キャッチは画像に焼き込むため、下記§3/§4の階層は「構成モック/デモでの再現用」。画像内文字のトーンは`08_art-direction.md`に従う。
 
 > 明朝体（serif）は「受賞・保証」など高級感を出したい一部見出しでのみ任意使用可。多用しない。
 

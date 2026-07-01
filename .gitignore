@@ -1,0 +1,7 @@
+# お客様提供写真はPublicリポジトリに含めない（使用許諾・プライバシー保護のため）
+# デモHTML(richelle_cupboard_pc_demo.html)はローカルのこのフォルダの画像を参照して表示する
+output/img_demo/
+
+# OS/エディタ
+.DS_Store
+Thumbs.db

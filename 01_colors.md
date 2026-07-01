@@ -17,9 +17,26 @@
 
 | トークン名 | カラーコード | 用途 |
 |-----------|------------|------|
-| `color-accent-orange` | `#E8621A` | CTA・最重要キーワード強調・POINTラベル |
+| `color-accent-orange` | `#e95d08` | CTA・最重要キーワード強調・POINTラベル ※実LP本番コード由来の確定値（旧#E8621Aから更新） |
 | `color-accent-gold` | `#B8952A` | 受賞・保証・ランキング・高級感訴求 |
 | `color-accent-gold-dark` | `#8B6E1A` | ゴールド帯の文字・枠線 |
+
+## 実LP準拠 確定パレット（2026 Noctカップボード本番コード由来・最優先）
+
+実際の本番HTML/CSSから抽出した確定値。今後はこれを一次基準とする。
+
+| トークン名 | カラーコード | 用途（実コードでの使われ方） |
+|-----------|------------|------|
+| `color-accent-orange` | `#e95d08` | `.orangeLabel`（白字ラベル帯）・FAQの左罫線4px・強調。**アクセントの主役** |
+| `color-brown-dark` | `#3a281a` | 本文の濃色・矢印(triangle/line)・区切り線。落ち着いた地の色 |
+| `color-table-head` | `#9c938c` | 比較表の見出し背景（トープ/グレー・白字）。td下罫線にも使用 |
+| `color-bg-cream-pale` | `#fff8f0` | FAQ・強調ボックスの極薄クリーム背景 |
+| `color-cta-green` | `#3E7B4F`（要確認・画像内の実測推定） | 実LPの見積CTAボタン色（画像に焼込）。※本デザインシステムのHTML CTAは指定により`#e95d08`を継続使用 |
+| `color-btn-brown` | btn_bg.gif（茶系画像・白文字26px） | ガイド誘導ボタン（配送/DIY/業者紹介へ）。画像ボタン |
+
+> ⚠️ CTAの実態：実LPの「無料お試し見積」CTAは**グリーン**（画像焼込）、ガイド誘導は**ブラウン画像ボタン**。オレンジ`#e95d08`は**ラベル・FAQ罫線・強調のアクセント**が主用途。
+> 本デザインシステムでは指定により**HTMLのCTAボタンはオレンジ`#e95d08`**を用いる（実LPと見た目が異なる点に留意）。
+> FAQボックス様式：`border-left:4px solid #e95d08; background:#fff8f0;`。比較表様式：`th{background:#9c938c;color:#fff;} td{border-bottom:1px solid #9c938c;}`。
 
 ## テキストカラー
 
