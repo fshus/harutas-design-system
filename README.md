@@ -29,6 +29,7 @@ harutas-design-system/
 ├── 04_sections.md     17セクションのHTML構造テンプレ＋画像プレースホルダー記法
 ├── 05_copy.md         トンマナ・キャッチコピー作法・禁止表現
 ├── 06_lp-prompt.md    【最重要】PDF＋画像→構成モックHTML自動生成プロンプト
+├── 07_rakuten-code-rules.md  楽天商品説明文の禁止コード規約＋画像指示フォーマット
 └── output/            生成物保管フォルダ
 ```
 
